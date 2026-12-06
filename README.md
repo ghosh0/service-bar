@@ -26,6 +26,6 @@ The original JSON is preserved. The cleaner produces 240 observations across 30 
 | October 9 `search` has a negative cost of −$130.28. | Exclude it from recorded spend as unverified. Keep the row’s other readings. |
 | Source rows around October 25–26 are out of chronological order. | Sort by date and service before serving the data. |
 
-## One change with more time
+## What I’d do differently
 
-Validate service identifiers against a source-owned catalog at ingest, which would help catch attribution problems before they appear in the dashboard.
+I built what I thought would be most useful within the time I had. With more time, I’d ask operations leads for feedback on what helps them make decisions during their morning review and what information the dashboard is missing. I’d use that feedback to decide what to add or improve.
