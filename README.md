@@ -2,7 +2,7 @@
 
 Run `npm run launch` from the project folder with Node.js 22.18 or later.
 It installs the locked dependencies and starts the dashboard at http://localhost:3000.
-Once installed, `npm run dev` starts the server directly.
+If the dependencies are already installed, `npm run dev` starts the server directly.
 
 Run `npm test` to check the data corrections and trend calculation.
 `npm run build` checks the production build.
